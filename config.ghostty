@@ -1,0 +1,9 @@
+theme = Material Design Colors
+copy-on-select = clipboard
+selection-background = #fc03db
+keybind = cmd+enter=ignore
+font-size=14
+font-thicken=true
+font-thicken-strength=1
+adjust-cell-height=1
+window-padding-x=10
